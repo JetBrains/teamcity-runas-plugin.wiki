@@ -1,2 +1,2 @@
-# [Home](/JetBrains/teamcity-runas-plugin/wiki)
-## [How to Use](/JetBrains/teamcity-runas-plugin/wiki/How-to-Use)
+## [Home](/JetBrains/teamcity-runas-plugin/wiki)
+### [How to Use](/JetBrains/teamcity-runas-plugin/wiki/How-to-Use)
