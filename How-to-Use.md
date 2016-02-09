@@ -1,3 +1,5 @@
+To install the plugin, put the zip archive to 'plugins' directory under TeamCity data directory. Restart the server.
+
 All you need is to:
 - Specify the configuration parameter "teamcity.agent.run_as_user" in the format: user_name or user_name@domain or domain\\user_name.
 - Specify the configuration parameter "teamcity.agent.run_as_password".
