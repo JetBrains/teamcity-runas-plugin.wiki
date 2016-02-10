@@ -1,1 +1,1 @@
-[File](JetBrains/teamcity-runas-plugin/docs/requirements.xlsx/)
+[File](JetBrains/teamcity-runas-plugin/docs/requirements.xlsx)
