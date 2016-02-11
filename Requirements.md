@@ -1,1 +1,1 @@
-[File](/JetBrains/teamcity-runas-plugin/blob/master/docs/requirements.csv)
+[File](/JetBrains/teamcity-runas-plugin/blob/master/docs/requirements.tsv)
