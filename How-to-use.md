@@ -1,5 +1,3 @@
-To install the plugin, put the zip archive to 'plugins' directory under TeamCity data directory. Restart the server.
-
 All you need is to add a [TeamCity Build Feature](https://confluence.jetbrains.com/display/TCDL/Adding+Build+Features) "RunAs", specify the an user name in the format: username or username@domain or domain\\username and specify the a password.
 
 ![For example](/JetBrains/teamcity-runas-plugin/blob/master/docs/RunAs.png)
