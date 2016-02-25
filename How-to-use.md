@@ -6,7 +6,7 @@ All you need is to add a [TeamCity Build Feature](https://confluence.jetbrains.c
 If you are starting agent as a windows service the following requirements must be met:
 - The agent's account should have administrative privileges.
 - The agent's account should have the ability to adjust memory quotas for a process and the ability to replace a process level token.
-These privileges can be added via *"Control Panel\\Administrative Tools\\Local Security Policy\\User Rights Assignment"*. See for [details](https://technet.microsoft.com/en-us/library/cc758168(v=ws.10).aspx). **The changes don't take effect until the next login.**
+This privilege can be added via *"Control Panel\\Administrative Tools\\Local Security Policy\\User Rights Assignment"*. See for [details](https://technet.microsoft.com/en-us/library/cc758168(v=ws.10).aspx). **The changes don't take effect until the next login.**
 
 # Additional options
 To specify additional options use the [TeamCity configuration parameter](https://confluence.jetbrains.com/display/TCDL/Configuring+Build+Parameters) *"run_as_additional_args"*. The list of additional options see in [this page](/JetBrains/teamcity-runas-plugin/wiki/runAs-tool).
