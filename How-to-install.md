@@ -1,1 +1,1 @@
-a
+To install the plugin, put the zip archive to 'plugins' directory under TeamCity data directory. Restart the server. For more information see [details](https://confluence.jetbrains.com/display/TCDL/Installing+Additional+Plugins).
