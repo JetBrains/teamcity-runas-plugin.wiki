@@ -10,7 +10,7 @@ To run build steps as **elevated administrative Windows account** *".\admin"*, o
 To run build steps as **limited** administrative Windows account *".\admin"*
 * Run TeamCity agent as a Windows service under the *"LocalSystem"* account
 * Use the *".\admin"* account form the ".\Administrators" group as the *runAs* user
-* Specify [additional option *"-il:low"*](https://github.com/JetBrains/teamcity-runas-plugin/wiki/Additional-options) to override [Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625963.aspx)
+* Specify [additional option *"-il:medium"*](https://github.com/JetBrains/teamcity-runas-plugin/wiki/Additional-options) to override [Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625963.aspx)
 
 To run build steps as **user** Windows account *".\user"*
 * Run TeamCity agent as a Windows service under the *"LocalSystem"* account
