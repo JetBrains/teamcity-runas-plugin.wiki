@@ -8,4 +8,5 @@ If you are starting agent as a windows service the following requirements must b
 - The agent's account should have the ability to adjust memory quotas for a process and the ability to replace a process level token.
 This privilege can be added via *"Control Panel\\Administrative Tools\\Local Security Policy\\User Rights Assignment\\Replace a process level token"*. See for [details](https://technet.microsoft.com/en-us/library/cc758168(v=ws.10).aspx). **The changes don't take effect until the next login.**
 
-# [Additional options](/JetBrains/teamcity-runas-plugin/wiki/Additional-options)
+# Additional options
+See [this page](/JetBrains/teamcity-runas-plugin/wiki/Additional-options)
