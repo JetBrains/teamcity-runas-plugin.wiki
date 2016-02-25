@@ -23,3 +23,9 @@
 * Can not be used under Windows services (because a Logon SID is needed, but Windows services do not have it)
 
 # Algorithm
+
+runAs tries to start a process in the "CreateProcessAsUser" mode under the specified Integrity Level (but below System Integrity Level) and it works when both conditions are met:
+* the initiator has at least a High Integrity Level (LocalSystem / Administrators)
+* the initiator has the privilege SeAssignPrimaryTokenPrivilege to replace a filtered access token (from the call "LogonUser") to the primary (unfiltered) access token
+
+If an error occurs runAs uses "CreateProcessWithLogonW" mode. In this case the new process will have no more than Medium Integrity Level and the command line argument *"-il:integrity_level"* is ignored.
