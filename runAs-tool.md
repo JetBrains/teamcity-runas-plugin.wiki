@@ -12,3 +12,12 @@
 | -c:configuration_file | text file, containing the any configuration arguments | | |
 | executable | executable file | | |
 | command_line_args | command line arguments, the maximum total length of "executable" and "command_line_args" is 1024 characters | X | empty |
+
+# Modes of operation
+## CreateProcessAsUser
+* Works with primary security access token
+* The privilege SeAssignPrimaryTokenPrivilege is needed (it allows a parent process to replace the access token that is associated with a child process)
+
+## CreateProcessWithLogonW
+* Uses the Secondary Logon service
+* Can not be used out under Windows services (because a Logon SID is needed, but Windows services do not have it)
