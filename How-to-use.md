@@ -1,4 +1,7 @@
-All you need is to add a [TeamCity Build Feature](https://confluence.jetbrains.com/display/TCDL/Adding+Build+Features) *"RunAs"*, specify the an user name in the format: *username* or *username@domain* or *domain\\username* and specify the a password.
+All you need is:
+* add a [TeamCity Build Feature](https://confluence.jetbrains.com/display/TCDL/Adding+Build+Features) *"RunAs"*
+* specify the an user name in the format: *username* or *username@domain* or *domain\\username*
+* specify the a password
 
 ![For example](/JetBrains/teamcity-runas-plugin/blob/master/docs/RunAs.png)
 
