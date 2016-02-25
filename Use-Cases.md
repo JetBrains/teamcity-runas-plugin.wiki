@@ -1,13 +1,13 @@
-### To run build steps as an **elevated administrative Windows account** *".\admin"*, option 1
+To run build steps as an **elevated administrative Windows account** *".\admin"*, option 1
 * Run TeamCity agent as a Windows service under the *LocalSystem* account
 * Use the *".\admin"* account form the "Administrators" group as the *runAs* user
 
-### To run build steps as an **elevated administrative Windows account** *".\admin"*, option 2
+To run build steps as an **elevated administrative Windows account** *".\admin"*, option 2
 * Run TeamCity as a Windows service under some administrative Windows account *".\agent"*
 * Ensure Windows account the *".\agent"* has the privilege *"SeAssignPrimaryTokenPrivilege"*. This privilege can be added via *"Control Panel\\Administrative Tools\\Local Security Policy\\User Rights Assignment\\Replace a process level token"*. See for [details](https://technet.microsoft.com/en-us/library/cc758168(v=ws.10).aspx). Restart the TeamCity agent if it is needed.
 * Use the *".\admin"* account form the "Administrators" group as the *runAs* user
 
-### To run build steps as an **limited** administrative Windows account *".\admin"*
+To run build steps as an **limited** administrative Windows account *".\admin"*
 * Run TeamCity agent as a Windows service under the *LocalSystem* account
 * Use the *".\admin"* account form the "Administrators" group as the *runAs* user
 * Specify [additional option *"-il:low"*](https://github.com/JetBrains/teamcity-runas-plugin/wiki/Additional-options)
