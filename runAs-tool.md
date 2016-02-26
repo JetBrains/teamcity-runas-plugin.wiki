@@ -8,7 +8,7 @@
 | -b:exit_code_base | base number for exit code | X | -100000 |
 | -l:log_level | logging level (*debug*\|*normal*\|*errors*\|*off*) | X | *normal* |
 | -il:integrity_level | [integrity level](https://msdn.microsoft.com/en-us/library/bb625963.aspx) (*auto*\|*untrusted*\|*low*\|*medium*\|*medium_plus*\|*high*) | X | *auto* |
-| -i:inheritance_mode |- set to **off** when environment variables should not be inherited from a parent process<br/>- set **on** when the environment variables should be inherited from a parent process<br/>- set to **auto** when the some environment variables should be inherited from a parent process, the list of environment variables which are overridden in the *auto* mode: APPDATA, HOMEDRIVE, HOMEPATH, LOCALAPPDATA, USERDOMAIN, USERDOMAIN_ROAMINGPROFILE, USERNAME, USERPROFILE | X | *auto* |
+| -i:inheritance_mode |- set to **off** when environment variables should not be inherited from a parent process<br/>- set **on** when the environment variables should be inherited from a parent process<br/>- set to **auto** when the some environment variables should be inherited from a parent process| X | *auto* |
 | -c:configuration_file | text file, containing the any configuration arguments | | |
 | executable | executable file | | |
 | command_line_args | command line arguments, the maximum total length of *executable* and *command_line_args* is 1024 characters | X | empty |
