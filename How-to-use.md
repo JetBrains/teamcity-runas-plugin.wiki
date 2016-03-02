@@ -8,7 +8,7 @@ All you need is:
 # Agent as a windows service
 If you are starting agent as a windows service the following requirements must be met:
 - The agent's account should have administrative privileges.
-- The agent's account should have the ability to adjust memory quotas for a process and the ability to replace a process level token.
+- The agent's account should have the ability to replace a process level token.
 This privilege can be added via *"Control Panel\\Administrative Tools\\Local Security Policy\\User Rights Assignment\\Replace a process level token"*. See for [details](https://technet.microsoft.com/en-us/library/cc758168(v=ws.10).aspx). To do it from the a script see [this page](https://gallery.technet.microsoft.com/scriptcenter/Grant-Revoke-Query-user-26e259b0). **The changes don't take effect until the next login. So you have to restart an agent.**
 
 # Additional options
