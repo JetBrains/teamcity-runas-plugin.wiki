@@ -5,6 +5,10 @@ All you need is:
 
 ![For example](/JetBrains/teamcity-runas-plugin/blob/master/docs/RunAs.png)
 
+Also you could specify these field using the [TeamCity configuration parameters](https://confluence.jetbrains.com/display/TCDL/Configuring+Build+Parameters) *"run_as_user"* and *"run_as_password"*.
+
+That's it! Once the build is run, the plugin runs all commands under the specified windows user account.
+
 # Agent as a windows service
 If you are starting agent as a windows service the following requirements must be met:
 - The agent's account should have administrative privileges.
