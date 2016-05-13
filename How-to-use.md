@@ -1,18 +1,19 @@
-All you need is:
-* add a [TeamCity Build Feature](https://confluence.jetbrains.com/display/TCDL/Adding+Build+Features) *"RunAs"*
-* specify the an user name in the format: *username* or *username@domain* or *domain\\username*
-* specify the a password
+All you need to do is:
+* add the *"RunAs"* [TeamCity Build Feature](https://confluence.jetbrains.com/display/TCDL/Adding+Build+Features)
+* specify the user name in the format: *username* or *username@domain* or *domain\\username*
+* specify the password
 
 ![For example](/JetBrains/teamcity-runas-plugin/blob/master/docs/RunAs.png)
 
-Also you could specify these field using the [TeamCity configuration parameters](https://confluence.jetbrains.com/display/TCDL/Configuring+Build+Parameters) *"run_as_user"* and *"run_as_password"*.
+You can also configure these settings using the [TeamCity configuration parameters](https://confluence.jetbrains.com/display/TCDL/Configuring+Build+Parameters) *"run_as_user"* and *"run_as_password"*.
 
-That's it! Once the build is run, the plugin runs all commands under the specified windows user account.
+That's it! Once the build is run, the plugin runs all commands under the specified Windows user account.
 
-# Agent as a windows service
-If you are starting agent as a windows service the following requirements must be met:
-- The agent's account should have an ability to replace a process level token.
-This privilege can be added via *"Control Panel\\Administrative Tools\\Local Security Policy\\User Rights Assignment\\Replace a process level token"*. See for [details](https://technet.microsoft.com/en-us/library/cc758168(v=ws.10).aspx). To do it from the a script see [this page](https://gallery.technet.microsoft.com/scriptcenter/Grant-Revoke-Query-user-26e259b0). **The changes don't take effect until the next login. So you have to restart an agent.**
+# Agent as a Windows service
+If you are starting the agent as a Windows service, the following requirements must be met:
+- The agent's account must have an ability to replace a process level token.
+This privilege can be added via *"Control Panel\\Administrative Tools\\Local Security Policy\\User Rights Assignment\\Replace a process level token"*. See for [details](https://technet.microsoft.com/en-us/library/cc758168(v=ws.10).aspx). 
+To do it from the a script, see [this page](https://gallery.technet.microsoft.com/scriptcenter/Grant-Revoke-Query-user-26e259b0). **The changes don't take effect until the next login, so you have to restart the agent.**
 
 # Additional options
 See [this page](/JetBrains/teamcity-runas-plugin/wiki/Additional-options)
