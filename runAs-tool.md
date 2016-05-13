@@ -9,24 +9,24 @@
 | -e:environment_var | set an environment variable in the format "name=value" | X | |
 | -l:log_level | logging level (*debug*\|*normal*\|*errors*\|*off*) | X | *normal* |
 | -il:integrity_level | [integrity level](https://msdn.microsoft.com/en-us/library/bb625963.aspx) (*auto*\|*untrusted*\|*low*\|*medium*\|*medium_plus*\|*high*) | X | *auto* |
-| -i:inheritance_mode |- set to **off** when environment variables should not be inherited from a parent process<br/>- set **on** when the environment variables should be inherited from a parent process<br/>- set to **auto** when the some environment variables should be inherited from a parent process| X | *auto* |
-| -c:configuration_file | text file, containing the any configuration arguments | | |
+| -i:inheritance_mode |- set to **off** when environment variables should not be inherited from the parent process<br/>- set **on** when the environment variables should be inherited from the  parent process<br/>- set to **auto** when some environment variables should be inherited from the parent process| X | *auto* |
+| -c:configuration_file | text file, containing any configuration arguments | | |
 | executable | executable file | | |
 | command_line_args | command line arguments, the maximum total length of *executable* and *command_line_args* is 1024 characters | X | empty |
 
 # Modes of operation
 ## "CreateProcessAsUser" mode
-* Works with primary security access token
-* The privilege SeAssignPrimaryTokenPrivilege is needed (it allows a parent process to replace the access token that is associated with a child process)
+* Works with the primary security access token
+* The privilege SeAssignPrimaryTokenPrivilege is needed (it allows the parent process to replace the access token associated with a child process)
 
 ## "CreateProcessWithLogonW" mode
 * Uses the Secondary Logon service
-* Can not be used under Windows services (because a Logon SID is needed, but Windows services do not have it)
+* Cannot be used under Windows services (because a Logon SID is needed, but Windows services do not have it)
 
 # Algorithm
 
-runAs tries to start a process in the "CreateProcessAsUser" mode under the specified Integrity Level (but below System Integrity Level) and it works when both conditions are met:
+runAs tries to start a process in the "CreateProcessAsUser" mode under the specified Integrity Level (but below the System Integrity Level) and it works when both conditions are met:
 * the initiator has at least a High Integrity Level (LocalSystem / Administrators)
-* the initiator has the privilege SeAssignPrimaryTokenPrivilege to replace a filtered access token (from the call "LogonUser") to the primary (unfiltered) access token
+* the initiator has the privilege SeAssignPrimaryTokenPrivilege to replace the filtered access token (from the call "LogonUser") to the primary (unfiltered) access token
 
-If an error occurs runAs uses "CreateProcessWithLogonW" mode. In this case the new process will have no more than Medium Integrity Level and the command line argument *"-il:integrity_level"* is ignored.
+If an error occurs, runAs uses the "CreateProcessWithLogonW" mode. In this case the new process will have no more than Medium Integrity Level and the command line argument *"-il:integrity_level"* is ignored.
