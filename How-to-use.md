@@ -17,3 +17,8 @@ To do it from a script, see [this page](https://gallery.technet.microsoft.com/sc
 
 # Additional options
 See [this page](/JetBrains/teamcity-runas-plugin/wiki/Additional-options)
+
+# Using with Maven
+You have 2 options:
+* Grant an read/write access to the RunAs user to the directory for Maven repository and all nested directories of the Agent user. For example: C:\Users\AgentUser\.m2.
+* Check option "Use own local artifact repository" in the TeamCity Maven plugin.
