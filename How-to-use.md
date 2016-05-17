@@ -19,6 +19,9 @@ To do it from a script, see [this page](https://gallery.technet.microsoft.com/sc
 See [this page](/JetBrains/teamcity-runas-plugin/wiki/Additional-options)
 
 # Using with Maven
-You have 2 options:
+Maven plugin pass arg "-Dmaven.repo.local=C:/Users/Nikolay.Pianikov/.m2/repository"
+You have several options:
+* Run an agent as Windows service.
+* Ran an agent as application with elevated administrative access.
 * Grant an read/write access to the RunAs user to the directory for Maven repository and all nested directories of the Agent user. For example: C:\Users\AgentUser\.m2.
 * Check option "Use own local artifact repository" in the TeamCity Maven plugin.
