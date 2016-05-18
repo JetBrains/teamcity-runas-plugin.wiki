@@ -23,8 +23,8 @@ To do it from a script, see [this page](https://gallery.technet.microsoft.com/sc
 An issue: the maven plugin are passing an argument like _"-Dmaven.repo.local=C:/Users/AgentUser/.m2/repository"_ (if "Use own local artifact repository" is unchecked), thus maven repository directory could be not accessible for _RunAsUser_.
 
 There are several options which can help:
-- Run an agent as an Windows service with administrative privileges. I this case _RunAsUser_ has access to directory _"C:\Users\AgentUser\.m2"_ by default.
-- Run an agent as an application with elevated administrative privileges. I this case _RunAsUser_ also has access to directory _"C:\Users\AgentUser\.m2"_ by default.
+
+Running an agent as a console:
 - Manually grant the read/write access to the _RunAsUser_ to the directory for Maven repository and all nested directories of the Agent user. For example: _"C:\Users\AgentUser\.m2"_.
 - Select option _"Use own local artifact repository"_ in the TeamCity _Maven_ plugin.
 
@@ -32,4 +32,5 @@ There are several options which can help:
 
 An issue: MSTest can't create a new process when running under a windows service.
 
-Running an agent as an Windows service you should specify the additional parameter "/noisolation" for _MTSest_ to avoid the creating new process for tests.
+Running an agent as a Windows service:
+- you should specify the additional parameter "/noisolation" for _MTSest_ to avoid the creating new process for tests.
