@@ -8,7 +8,9 @@
 | -b:exit_code_base | base number for exit code | X | -100000 |
 | -e:environment_var | set an environment variable in the format "name=value" | X | |
 | -l:log_level | logging level (*debug*\|*normal*\|*errors*\|*off*) | X | *normal* |
-| -il:integrity_level | [integrity level](https://msdn.microsoft.com/en-us/library/bb625963.aspx) (*auto*\|*untrusted*\|*low*\|*medium*\|*medium_plus*\|*high*) | X | *auto* |
+| -il:integrity_level | [integrity level](https://msdn.microsoft.com/en-us/library/bb625963.aspx) 
+(*auto*\|*untrusted*\|*low*\|*medium*\|*medium_plus*\|*high*) | X | *auto* |
+| -l:logon_type | logging level (*interactive*\|*network*\|*service*) | X | *interactive* |
 | -i:inheritance_mode |- set to **off** when environment variables should not be inherited from the parent process<br/>- set **on** when the environment variables should be inherited from the  parent process<br/>- set to **auto** when some environment variables should be inherited from the parent process| X | *auto* |
 | -c:configuration_file | text file, containing any configuration arguments | | |
 | executable | executable file | | |
