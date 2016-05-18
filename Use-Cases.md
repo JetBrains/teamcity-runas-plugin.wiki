@@ -12,7 +12,7 @@ To run build steps as an **elevated administrative Windows account** *".\admin"*
 To run build steps as a **limited** administrative Windows account *".\admin"*
 * Run the TeamCity agent as a Windows service under the *"LocalSystem"* account
 * Use the *".\admin"* account from the ".\Administrators" group as the *runAs* user
-* Specify the [additional option *"-il:medium"*](https://github.com/JetBrains/teamcity-runas-plugin/wiki/Additional-options) to override the [Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625963.aspx)
+* Specify the [additional option](/JetBrains/teamcity-runas-plugin/wiki/runAs-tool) _"-il:medium"_ to override the [Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625963.aspx)
 
 To run build steps as a **user** Windows account *".\user"*
 * Run the TeamCity agent as a Windows service under the *"LocalSystem"* account
@@ -21,4 +21,4 @@ To run build steps as a **user** Windows account *".\user"*
 To run build steps as an **untrusted guest** Windows account *".\guest"*
 * Run the TeamCity agent as a Windows service under the *"LocalSystem"* account
 * Use the *".\user"* account from the ".\Guests" group as the *runAs* user
-* Specify the [additional option *"-il:unrusted"*](https://github.com/JetBrains/teamcity-runas-plugin/wiki/Additional-options) to override the [Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625963.aspx)
+* Specify the [additional option](/JetBrains/teamcity-runas-plugin/wiki/runAs-tool) _"-il:unrusted"_ to override the [Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625963.aspx)
