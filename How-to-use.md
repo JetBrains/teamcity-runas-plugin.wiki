@@ -27,4 +27,4 @@ There are several options which can help:
 * Select option _"Use own local artifact repository"_ in the TeamCity _Maven_ plugin.
 
 # Using with _MTSest_
-Running an agent as an Windows service you should pass the additional parameter "/noisolation" to avoid the creating new process for tests.
+Running an agent as an Windows service you should specify the additional parameter "/noisolation" for _MTSest_ to avoid the creating new process for tests.
