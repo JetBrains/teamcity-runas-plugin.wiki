@@ -30,6 +30,6 @@ There are several options which can help:
 
 # Using with _MTSest_
 
-An issue: MSTest cant create new process when running under windows service
+An issue: MSTest can't create a new process when running under a windows service
 
 Running an agent as an Windows service you should specify the additional parameter "/noisolation" for _MTSest_ to avoid the creating new process for tests.
