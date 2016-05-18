@@ -11,7 +11,7 @@ That's it! Once the build is run, the plugin runs all commands under the specifi
 
 # Agent as a Windows service
 If you are starting the agent as a Windows service, the following requirements must be met:
-- The agent's account (for example _AgentUser_) must have an ability to replace a process level token.
+The agent's account (for example _AgentUser_) must have an ability to replace a process level token.
 This privilege can be added via *"Control Panel\\Administrative Tools\\Local Security Policy\\User Rights Assignment\\Replace a process level token"*. See for [details](https://technet.microsoft.com/en-us/library/cc758168(v=ws.10).aspx). 
 To do it from a script, see [this page](https://gallery.technet.microsoft.com/scriptcenter/Grant-Revoke-Query-user-26e259b0). **The changes don't take effect until the next login, so you have to restart the agent.**
 
@@ -23,10 +23,10 @@ See [this page](/JetBrains/teamcity-runas-plugin/wiki/Additional-options)
 An issue: the maven plugin are passing an argument like _"-Dmaven.repo.local=C:/Users/AgentUser/.m2/repository"_ (if "Use own local artifact repository" is unchecked), thus maven repository directory could be not accessible for _RunAsUser_.
 
 There are several options which can help:
-* Run an agent as an Windows service with administrative privileges. I this case _RunAsUser_ has access to directory _"C:\Users\AgentUser\.m2"_ by default.
-* Run an agent as an application with elevated administrative privileges. I this case _RunAsUser_ also has access to directory _"C:\Users\AgentUser\.m2"_ by default.
-* Manually grant the read/write access to the _RunAsUser_ to the directory for Maven repository and all nested directories of the Agent user. For example: _"C:\Users\AgentUser\.m2"_.
-* Select option _"Use own local artifact repository"_ in the TeamCity _Maven_ plugin.
+- Run an agent as an Windows service with administrative privileges. I this case _RunAsUser_ has access to directory _"C:\Users\AgentUser\.m2"_ by default.
+- Run an agent as an application with elevated administrative privileges. I this case _RunAsUser_ also has access to directory _"C:\Users\AgentUser\.m2"_ by default.
+- Manually grant the read/write access to the _RunAsUser_ to the directory for Maven repository and all nested directories of the Agent user. For example: _"C:\Users\AgentUser\.m2"_.
+- Select option _"Use own local artifact repository"_ in the TeamCity _Maven_ plugin.
 
 # Using with _MTSest_
 
