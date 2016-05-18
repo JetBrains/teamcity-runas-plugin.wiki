@@ -20,4 +20,4 @@ An issue: the maven plugin are passing an argument like _"-Dmaven.repo.local=C:/
 By default at least one of the following requirements must be met:
 - Manually grant the read/write access to the _RunAsUser_ to the directory for Maven repository and all nested directories of the Agent user. For example: _"C:\Users\AgentUser\.m2"_.
 - Select option _"Use own local artifact repository"_ in the TeamCity _Maven_ plugin.
-- Use _RunAsUser_ with elevated administrative privies.
+- Use _RunAsUser_ with [elevated administrator privileges](https://github.com/JetBrains/teamcity-runas-plugin/wiki/Elevated-administrator-privileges).
