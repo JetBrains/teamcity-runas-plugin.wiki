@@ -25,3 +25,6 @@ There are several options which can help:
 * Run an agent as an application with elevated administrative privileges. I this case _RunAsUser_ also has access to directory _"C:\Users\AgentUser\.m2"_ by default.
 * Manually grant the read/write access to the _RunAsUser_ to the directory for Maven repository and all nested directories of the Agent user. For example: _"C:\Users\AgentUser\.m2"_.
 * Select option _"Use own local artifact repository"_ in the TeamCity _Maven_ plugin.
+
+# Using with _MTSest_
+Running an agent as an Windows service you should pass the additional parameter "/noisolation" to avoid the creating new process for tests.
