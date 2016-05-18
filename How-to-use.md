@@ -9,14 +9,14 @@ You can also configure these settings using the [TeamCity configuration paramete
 
 That's it! Once the build is run, the plugin runs all commands under the specified Windows user account.
 
-# Agent as a Windows service
+# Additional options
+See [this page](/JetBrains/teamcity-runas-plugin/wiki/Additional-options)
+
+# Using an agent as a Windows service
 If you are starting the agent as a Windows service, the following requirements must be met:
 The agent's account (for example _AgentUser_) must have an ability to replace a process level token.
 This privilege can be added via *"Control Panel\\Administrative Tools\\Local Security Policy\\User Rights Assignment\\Replace a process level token"*. See for [details](https://technet.microsoft.com/en-us/library/cc758168(v=ws.10).aspx). 
 To do it from a script, see [this page](https://gallery.technet.microsoft.com/scriptcenter/Grant-Revoke-Query-user-26e259b0). **The changes don't take effect until the next login, so you have to restart the agent.**
-
-# Additional options
-See [this page](/JetBrains/teamcity-runas-plugin/wiki/Additional-options)
 
 # Using with _Maven_
 
