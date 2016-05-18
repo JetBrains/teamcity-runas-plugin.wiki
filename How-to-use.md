@@ -9,8 +9,7 @@ You can also configure these settings using the [TeamCity configuration paramete
 
 That's it! Once the build is run, the plugin runs all commands under the specified Windows user account.
 
-# Additional options
-See [this page](/JetBrains/teamcity-runas-plugin/wiki/Additional-options)
+See [Additional arguments](/JetBrains/teamcity-runas-plugin/wiki/Additional-options)
 
 # Using an agent as a Windows service
 If you are starting the agent as a Windows service, the following requirements must be met:
