@@ -22,7 +22,7 @@ To do it from a script, see [this page](https://gallery.technet.microsoft.com/sc
 
 An issue: the maven plugin are passing an argument like _"-Dmaven.repo.local=C:/Users/AgentUser/.m2/repository"_ (if "Use own local artifact repository" is unchecked), thus maven repository directory could be not accessible for _RunAsUser_.
 
-Running an agent as a console:
+Running an agent as a console at least one of the following requirements must be met:
 - Manually grant the read/write access to the _RunAsUser_ to the directory for Maven repository and all nested directories of the Agent user. For example: _"C:\Users\AgentUser\.m2"_.
 - Select option _"Use own local artifact repository"_ in the TeamCity _Maven_ plugin.
 
