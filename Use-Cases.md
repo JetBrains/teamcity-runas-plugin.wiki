@@ -17,4 +17,4 @@ To run build steps as a **user** Windows account *".\user"*
 To run build steps as an **untrusted guest** Windows account *".\guest"*
 * Run the TeamCity agent as a Windows service under the *"LocalSystem"* account
 * Use the *".\user"* account from the ".\Guests" group as the *runAs* user
-* Specify the [additional option](/JetBrains/teamcity-runas-plugin/wiki/runAs-tool) _"-il:unrusted"_ to override the _"-_"unrusted"_ is a [Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625963.aspx)
+* Specify the [additional option](/JetBrains/teamcity-runas-plugin/wiki/runAs-tool) _"-il:unrusted"_ to override the default Windows Integrity Level. _"unrusted"_ is a [Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625963.aspx)
