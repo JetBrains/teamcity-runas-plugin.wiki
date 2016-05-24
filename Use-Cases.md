@@ -8,13 +8,16 @@ To run build steps as an **elevated administrative Windows account** *".\admin"*
 * Ensure the *".\agent"* Windows account has the privilege *"SeAssignPrimaryTokenPrivilege"*. This privilege can be added via *"Control Panel\\Administrative Tools\\Local Security Policy\\User Rights Assignment\\Replace a process level token"*. See [details](https://technet.microsoft.com/en-us/library/cc758168(v=ws.10).aspx). Restart the TeamCity agent if it is needed.
 * Use the *".\admin"* account from the ".\Administrators" group as the *runAs* user
 * Use [additional options](/JetBrains/teamcity-runas-plugin/wiki/runAs-tool) _"-il:high"_.
+
 _"high"_ is a [Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625963.aspx)
 
 To run build steps as a **user** Windows account *".\user"*
-* Run the TeamCity agent as a Windows service under the *"LocalSystem"* account
+* Run the TeamCity agent by any way
 * Use the *".\user"* account from the ".\Users" group as the *runAs* user
 
 To run build steps as an **untrusted guest** Windows account *".\guest"*
-* Run the TeamCity agent as a Windows service under the *"LocalSystem"* account
+* Run the TeamCity agent by any way
 * Use the *".\user"* account from the ".\Guests" group as the *runAs* user
-* Specify the [additional option](/JetBrains/teamcity-runas-plugin/wiki/runAs-tool) _"-il:unrusted"_ to override the default Windows Integrity Level. _"unrusted"_ is a [Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625963.aspx)
+* Specify the [additional option](/JetBrains/teamcity-runas-plugin/wiki/runAs-tool) _"-il:unrusted"_ to override the default Windows Integrity Level.
+
+_"unrusted"_ is a [Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625963.aspx)
