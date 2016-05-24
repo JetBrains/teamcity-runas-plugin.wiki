@@ -13,20 +13,3 @@
 | -c:configuration_file | text file, containing any configuration arguments | | |
 | executable | executable file | | |
 | command_line_args | command line arguments, the maximum total length of *executable* and *command_line_args* is 1024 characters | X | empty |
-
-# Modes of operation
-## "CreateProcessAsUser" mode
-* Works with the primary security access token
-* The privilege SeAssignPrimaryTokenPrivilege is needed (it allows the parent process to replace the access token associated with a child process)
-
-## "CreateProcessWithLogonW" mode
-* Uses the Secondary Logon service
-* Cannot be used under Windows services (because a Logon SID is needed, but Windows services do not have it)
-
-# Algorithm
-
-runAs tries to start a process in the "CreateProcessAsUser" mode under the specified Integrity Level (but below the System Integrity Level) and it works when both conditions are met:
-* the initiator has at least a High Integrity Level (LocalSystem / Administrators)
-* the initiator has the privilege SeAssignPrimaryTokenPrivilege to replace the filtered access token (from the call "LogonUser") to the primary (unfiltered) access token
-
-If an error occurs, runAs uses the "CreateProcessWithLogonW" mode. In this case the new process will have no more than Medium Integrity Level and the command line argument *"-il:integrity_level"* is ignored.
