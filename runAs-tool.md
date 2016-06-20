@@ -19,6 +19,7 @@ The _runAs_ tool uses several ways to login:
 * When TC agent works under a service and an user wants to elevate the integrity level: `LogonUser(LOGON32_LOGON_NETWORK)`
 * When TC agent works under a service and an user does not want to elevate the integrity level: 
 `LogonUser(LOGON32_LOGON_INTERACTIVE)`
-* When TC agent does not work under a service and an user wants to elevate the integrity level: `CreateProcessWithTokenW(LOGON_NETCREDENTIALS_ONLY)`
-* When TC agent does not work under a service and an user does not want to elevate the integrity level: 
+* When TC agent does not work under: 
 `CreateProcessWithLogonW()`
+
+Of course an Windows account should have appropriate [rights](https://msdn.microsoft.com/ru-ru/library/windows/desktop/bb545671(v=vs.85).aspx).
