@@ -13,3 +13,12 @@
 | -c:configuration_file | text file, containing any configuration arguments | | |
 | executable | executable file | | |
 | command_line_args | command line arguments, the maximum total length of *executable* and *command_line_args* is 1024 characters | X | empty |
+
+The _runAs_ tool uses several ways to login:
+
+* When TC agent works under a service and an user wants to elevate the integrity level: `LogonUser(LOGON32_LOGON_NETWORK)`
+* When TC agent works under a service and an user does not want to elevate the integrity level: 
+`LogonUser(LOGON32_LOGON_INTERACTIVE)`
+* When TC agent does not work under a service and an user wants to elevate the integrity level: `CreateProcessWithTokenW(LOGON_NETCREDENTIALS_ONLY)`
+* When TC agent does not work under a service and an user does not want to elevate the integrity level: 
+`CreateProcessWithLogonW()`
