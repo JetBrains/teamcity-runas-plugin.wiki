@@ -13,13 +13,3 @@
 | -c:configuration_file | text file, containing any configuration arguments | | |
 | executable | executable file | | |
 | command_line_args | command line arguments, the maximum total length of *executable* and *command_line_args* is 1024 characters | X | empty |
-
-The _runAs_ tool uses several ways to login:
-
-* When TC agent works under a service and an user wants to elevate the integrity level: `LogonUser(LOGON32_LOGON_NETWORK)`
-* When TC agent works under a service and an user does not want to elevate the integrity level: 
-`LogonUser(LOGON32_LOGON_INTERACTIVE)`
-* When TC agent does not work under: 
-`CreateProcessWithLogonW()`
-
-Of course an Windows account should have appropriate privileges. This privileges can be added via *"Control Panel\\Administrative Tools\\Local Security Policy\\User Rights Assignment"* via a local security policy. See for [details](https://technet.microsoft.com/en-us/library/cc758168(v=ws.10).aspx).
