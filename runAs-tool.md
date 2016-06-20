@@ -22,4 +22,4 @@ The _runAs_ tool uses several ways to login:
 * When TC agent does not work under: 
 `CreateProcessWithLogonW()`
 
-Of course an Windows account should have appropriate [rights](https://msdn.microsoft.com/ru-ru/library/windows/desktop/bb545671(v=vs.85).aspx). This privileges can be added via *"Control Panel\\Administrative Tools\\Local Security Policy\\User Rights Assignment"*. See for [details](https://technet.microsoft.com/en-us/library/cc758168(v=ws.10).aspx).
+Of course an Windows account should have appropriate [rights](https://msdn.microsoft.com/ru-ru/library/windows/desktop/bb545671(v=vs.85).aspx). This privileges can be added via *"Control Panel\\Administrative Tools\\Local Security Policy\\User Rights Assignment"* for local accounts. See for [details](https://technet.microsoft.com/en-us/library/cc758168(v=ws.10).aspx).
