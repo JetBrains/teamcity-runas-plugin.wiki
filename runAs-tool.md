@@ -26,10 +26,10 @@ Another your account could have standard user privileges, but high integrity lev
 Windows API provides 2 ways to do _"runAs"_:
 _CreateProcessAsUser_ (1) and _CreateProcessWithLogonW_ (2)
 
-(1) does it directly. Integrity level can be "High" (if primary security access token is used).
-(2) does it via dedicated logon service. Integrity level can be less than or equal "Medium" in common case. But this service can make it higher via the "Admin elevation" dialog and it is not our case.
+* (1) does it directly. Integrity level can be "High" (if primary security access token is used).
+* (2) does it via dedicated logon service. Integrity level can be less than or equal "Medium" in common case. But this service can make it higher via the "Admin elevation" dialog and it is not our case.
 
-To use (1) caller (TC agent) should have _SE_ASSIGNPRIMARYTOKEN_NAME_ privilege to replace a filtered (by Windows core) security access token by a primary (not filtered) security access token with the full set of privileges ("High" integrity leve). See this [page](https://msdn.microsoft.com/ru-ru/library/windows/desktop/ms682429(v=vs.85).aspx).
+To use (1) caller (TC agent) **should have _SE_ASSIGNPRIMARYTOKEN_NAME_** privilege to replace a filtered (by Windows core) security access token by a primary (not filtered) security access token with the full set of privileges ("High" integrity leve). See this [page](https://msdn.microsoft.com/ru-ru/library/windows/desktop/ms682429(v=vs.85).aspx).
 
-To use (2) caller (TC agent) should have a logon SID. See [this](https://msdn.microsoft.com/en-us/library/windows/desktop/ms682431(v=vs.85).aspx).
+To use (2) caller (TC agent) **should have a logon SID**. See [this](https://msdn.microsoft.com/en-us/library/windows/desktop/ms682431(v=vs.85).aspx).
 You cannot call _CreateProcessWithLogonW_ from a process that is running under the _"LocalSystem"_ account, because the function uses the logon SID in the caller token, and the token for the _"LocalSystem"_ account does not contain this SID. As an alternative, use the (1) or use other accounts.
