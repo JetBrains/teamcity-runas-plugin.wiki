@@ -19,15 +19,15 @@
 Each account has a set of privileges is like a set of abilities.
 Windows integrity level is like a filter of abilities.
 
-So your account could have administrative privileges, but low integrity level. In this case the most of privileges will be filtered. For example: administrator in the Chrome browser.
+So your account could have administrative privileges, but _low_ integrity level. In this case the most of privileges will be filtered. For example: administrator in the Chrome browser.
 
-Another your account could have standard user privileges, but high integrity level. In this case the most of privileges will not be filtered. For example: some Windows service working under the standard user account.
+Another your account could have standard user privileges, but _high_ integrity level. In this case the most of privileges will not be filtered. For example: some Windows service working under the standard user account.
 
 Windows API provides 2 ways to do _"runAs"_:
 _CreateProcessAsUser_ (1) and _CreateProcessWithLogonW_ (2)
 
-* (1) does it directly. Integrity level can be "High" (if primary security access token is used).
-* (2) does it via dedicated logon service. Integrity level can be less than or equal "Medium" in common case. But this service can make it higher via the "Admin elevation" dialog and it is not our case.
+* (1) does it directly. Integrity level can be **_"High"_** (if primary security access token is used).
+* (2) does it via dedicated logon service. Integrity level can be less than or equal **_"Medium"_** in common case. But this service can make it higher via the "Admin elevation" dialog and it is not our case.
 
 To use (1) caller (TC agent) **should have _SE_ASSIGNPRIMARYTOKEN_NAME_** privilege to replace a filtered (by Windows core) security access token by a primary (not filtered) security access token with the full set of privileges ("High" integrity leve). See this [page](https://msdn.microsoft.com/ru-ru/library/windows/desktop/ms682429(v=vs.85).aspx).
 
