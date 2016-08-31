@@ -1,6 +1,6 @@
 Welcome to the TeamCity runAs plugin wiki!
 
-runAs plugin provides an ability to run TeamCity builds under the specified windows user account.
+The runAs plugin provides an ability to run TeamCity builds under the specified Windows user account.
 
 # Purpose
 * To isolate the build processes to the needs of users
