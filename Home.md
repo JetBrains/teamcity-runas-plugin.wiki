@@ -1,6 +1,6 @@
 Welcome to the TeamCity runAs plugin wiki!
 
-**This plugin is in an experimental state and may change significantly in the future,. The plugin is provided without any  warranty and JetBrains accepts no responsibility for the compatibility, functionality, bugs, possible data loss, etc.**
+**This plugin is in an experimental state and may change significantly in the future. The plugin is provided without any  warranty and JetBrains accepts no responsibility for the compatibility, functionality, bugs, possible data loss, etc.**
 
 The runAs plugin provides an ability to run TeamCity builds under the specified Windows user account.
 
