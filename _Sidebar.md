@@ -2,8 +2,8 @@
 ### [How to Install](/JetBrains/teamcity-runas-plugin/wiki/How-to-install)
 ### [How to Use](/JetBrains/teamcity-runas-plugin/wiki/How-to-use)
 ## Windows
-### [runAs tool for Windows](https://github.com/JetBrains/runAs/blob/master/README.md)
 ### [Use Cases](/JetBrains/teamcity-runas-plugin/wiki/Use-Cases)
+### [runAs tool for Windows](https://github.com/JetBrains/runAs/blob/master/README.md)
 ## Linux
 ## Contribution
 ### [Requirements](/JetBrains/teamcity-runas-plugin/blob/master/docs/requirements.tsv)
