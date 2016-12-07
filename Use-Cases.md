@@ -3,7 +3,7 @@ If you are starting the agent as a Windows service, an agent's account (for exam
 
 # Using with _Maven_
 
-The issue: the Maven plugin passes an argument like _"-Dmaven.repo.local=C:/Users/AgentUser/.m2/repository"_ (if "Use own local artifact repository" is unchecked), thus maven repository directory cannot be not accessible for the _RunAsUser_ Windows account.
+The issue: the Maven plugin passes an argument like _"-Dmaven.repo.local=C:/Users/AgentUser/.m2/repository"_ (if "Use own local artifact repository" is unchecked), thus maven repository directory might be not accessible for the _RunAsUser_ Windows account.
 
 Perform at least one of the following required actions:
 - Manually grant the read/write access to the _RunAsUser_ to the directory for _Maven_ repository and all nested directories of the _AgentUser_. For example: _"C:/Users/AgentUser/.m2"_.
