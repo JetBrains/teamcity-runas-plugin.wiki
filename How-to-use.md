@@ -1,6 +1,6 @@
 All you need to do is:
 * add the *"RunAs"* [TeamCity Build Feature](https://confluence.jetbrains.com/display/TCDL/Adding+Build+Features) or use advanced options of any build step
-* specify the user name for _RunAsUser_ in the format: *username* or *username@domain* or *domain\\username*
+* specify the user name for _RunAsUser_. For Windows the follwoing formats are acceptable: *username* or *username@domain* or *domain\\username*
 * specify the password
 
 ![For example](/JetBrains/teamcity-runas-plugin/blob/master/docs/RunAs.png)
