@@ -12,7 +12,7 @@ Perform at least one of the following required actions:
 
 # Using with _Gradle_
 
-The issue: the directory gradle's repository cannot be not accessible for the _RunAsUser_ Windows account.
+The issue: the directory gradle's repository might be not accessible for the _RunAsUser_ Windows account.
 
 Perform at least one of the following required actions:
 - Manually grant the read/write access to the _RunAsUser_ to the directory for _Gradle_ repository and all nested directories of the _AgentUser_. For example: _"C:/Users/AgentUser/.gradle"_.
