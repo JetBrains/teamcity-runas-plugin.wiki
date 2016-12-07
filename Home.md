@@ -6,8 +6,7 @@ The runAs plugin provides an ability to run TeamCity builds under the specified 
 
 # Purpose
 * To isolate the build processes to the needs of users
-* To run TeamCity build steps under specified user Windows/Linux account
+* To run TeamCity build steps under the specified user Windows/Linux account
 
-# Scope
-* Works on Windows and Linux TeamCity agents
+# Issues are left out of scope
 * It is not responsible for the configuration accounts/groups
