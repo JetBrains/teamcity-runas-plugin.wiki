@@ -14,11 +14,11 @@ To install socat from source code:
 
 `cd /opt`
 
-`wget http://www.dest-unreach.org/socat/download/socat-1.7.1.2.tar.gz`
+`wget http://www.dest-unreach.org/socat/download/socat-1.7.3.1.tar.gz`
 
-`tar -zxvf socat-1.7.1.2.tar.gz`
+`tar -zxvf socat-1.7.3.1.tar.gz`
 
-`cd socat-1.7.1.2`
+`cd socat-1.7.3.1`
 
 `./configure`
 
