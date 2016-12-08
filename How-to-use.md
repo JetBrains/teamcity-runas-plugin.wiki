@@ -13,6 +13,6 @@ You also could configure settings using the [TeamCity configuration parameters](
 
 * _run_as_password_ - user password
 
-* _run_as_additional_args_ - additional command line arguments for [_runAs_ tool]https://github.com/JetBrains/runAs/blob/master/README.md)
+* _run_as_additional_args_ - additional command line arguments for [_runAs_ tool](https://github.com/JetBrains/runAs/blob/master/README.md)
 
 -Dteamcity.runas.ui.enabled=false
