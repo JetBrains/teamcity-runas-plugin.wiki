@@ -7,12 +7,12 @@ All you need to do is:
 
 That's it! Once the build is run, the plugin runs all commands under the specified Windows user account.
 
-You also could configure these settings using the [TeamCity configuration parameters](https://confluence.jetbrains.com/display/TCDL/Configuring+Build+Parameters) or in  the file `buildAgent\conf\buildAgent.properties` for each build agent:
+You also could configure settings using the [TeamCity configuration parameters](https://confluence.jetbrains.com/display/TCDL/Configuring+Build+Parameters) or in  the file `buildAgent\conf\buildAgent.properties` for each build agent:
 
-* _run_as_user_ 
+* _run_as_user_ - user name
 
-* _run_as_password_
+* _run_as_password_ - user password
 
-* _run_as_additional_args_ see [additional options](/JetBrains/teamcity-runas-plugin/wiki/runAs-tool) for details
+* _run_as_additional_args_ - additional command line arguments for [_runAs_ tool](/JetBrains/teamcity-runas-plugin/wiki/runAs-tool)
 
 -Dteamcity.runas.ui.enabled=false
