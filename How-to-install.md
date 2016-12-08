@@ -6,7 +6,7 @@ If you are starting the agent as a Windows service, an agent's account (for exam
 # Using a TeamCity agent on Linux
 For TeamCity agents under Linux you should install [socat](http://www.dest-unreach.org/socat/).
 
-To install socat Under Debian / Ubuntu Linux use the following command:
+To install socat under Debian / Ubuntu Linux use the following command:
 
 `sudo apt-get update && sudo apt-get install socat`
 
