@@ -4,7 +4,7 @@
 ## Windows
 ### [Use Cases](/JetBrains/teamcity-runas-plugin/wiki/Use-Cases)
 ### [runAs tool for Windows](https://github.com/JetBrains/runAs/blob/master/README.md)
-### [How to build plugin](/JetBrains/teamcity-runas-plugin/wiki/How-to-build-plugin)
+### [How to build plugin](/JetBrains/teamcity-runas-plugin/wiki/How-to-build-plugin-under-windows)
 ## Linux
 ### [Use Cases](/JetBrains/teamcity-runas-plugin/wiki/Use-Cases-Linux)
 ## Contribution
