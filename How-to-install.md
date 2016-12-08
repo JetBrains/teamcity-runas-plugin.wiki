@@ -10,10 +10,12 @@ To install socat Under Debian / Ubuntu Linux use the following command:
 `sudo apt-get update && sudo apt-get install socat`
 
 To install socat from source code:
-`cd /opt`
-`wget http://www.dest-unreach.org/socat/download/socat-1.7.1.2.tar.gz`
-`tar -zxvf socat-1.7.1.2.tar.gz`
-`cd socat-1.7.1.2`
-`./configure`
-`make`
-`make install`
+`
+cd /opt
+wget http://www.dest-unreach.org/socat/download/socat-1.7.1.2.tar.gz
+tar -zxvf socat-1.7.1.2.tar.gz
+cd socat-1.7.1.2
+./configure
+make
+make install
+`
