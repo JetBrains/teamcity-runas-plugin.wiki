@@ -12,10 +12,15 @@ You also can configure settings using the [TeamCity configuration parameters](ht
 
 * _run_as_user_ - user name
 
-* _run_as_password_ - user password
+* _secure:run_as_password_ - user password
 
 * _run_as_additional_args_ - additional command line arguments for [_runAs_ tool](https://github.com/JetBrains/runAs/blob/master/README.md)
 
-# TeamCity server parameters
+# Implicit mode
+Sometimes there is a case when all build steps on the TeamCity agent should be runned under the specific user account. To use this scenario you should:
 
--Dteamcity.runas.ui.enabled=false - to disable UI extensions for _runAs_ plugin
+* Disable UI extensions for _runAs_ plugin via TeamCity server parameters. For example using `-Dteamcity.runas.ui.enabled=false`
+
+* Specify user name, user password in `buildAgent\conf\buildAgent.properties` for each build agent. For example file `c:\buildAgent\conf\buildAgent.properties` might containt the following additional lines:
+`run_as_user=MyUser`
+`secure\:run_as_password=MyPassword`
