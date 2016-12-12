@@ -12,15 +12,7 @@ Sometimes there is a case when all build steps on a TeamCity agent should be run
 
 * Disable UI extensions for _runAs_ plugin via TeamCity server parameters. For example using the `-Dteamcity.runas.ui.enabled=false` command line argument
 
-* Configure _runAs_ tool settings using the [TeamCity configuration parameters](https://confluence.jetbrains.com/display/TCDL/Configuring+Build+Parameters) or in  the file `buildAgent\conf\buildAgent.properties` for each build agent:
-
-** _run_as_user_ - user name
-
-** _secure\:run_as_password_ - user password
-
-** _run_as_additional_args_ - additional command line arguments for [_runAs_ tool](https://github.com/JetBrains/runAs/blob/master/README.md)
-
-For example the file `c:\buildAgent\conf\buildAgent.properties` may contain the following additional lines: 
+* Configure _runAs_ tool settings using the [TeamCity configuration parameters](https://confluence.jetbrains.com/display/TCDL/Configuring+Build+Parameters) or in  the file `buildAgent\conf\buildAgent.properties` for each build agent: _run_as_user_ - for user name, _secure\:run_as_password_ - for password and _run_as_additional_args_ - for additional command line arguments for [_runAs_ tool](https://github.com/JetBrains/runAs/blob/master/README.md). For example the file `c:\buildAgent\conf\buildAgent.properties` may contain the following additional lines: 
 
 `run_as_user=MyUser`
 
