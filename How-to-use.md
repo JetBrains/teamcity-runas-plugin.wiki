@@ -18,4 +18,4 @@ Sometimes there is a case when all build steps on a TeamCity agent should be run
 
 `secure\:run_as_password=MyPassword`
 
-Note that the symbol ":" should be escaped by additional symbol "\".
+Note that the symbol ":" should be escaped by the additional symbol "\".
