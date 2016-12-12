@@ -19,8 +19,8 @@ You also can configure settings using the [TeamCity configuration parameters](ht
 # Implicit mode
 Sometimes there is a case when all build steps on the TeamCity agent should be runned under the specific user account. To use this scenario you should:
 
-* Disable UI extensions for _runAs_ plugin via TeamCity server parameters. For example using `-Dteamcity.runas.ui.enabled=false`
+* Disable UI extensions for _runAs_ plugin via TeamCity server parameters. For example using the `-Dteamcity.runas.ui.enabled=false` command line argument
 
-* Specify user name, user password in `buildAgent\conf\buildAgent.properties` for each build agent. For example file `c:\buildAgent\conf\buildAgent.properties` might containt the following additional lines:
+* Specify the user name and the user password in a `buildAgent\conf\buildAgent.properties` file for each build agent. For example the file `c:\buildAgent\conf\buildAgent.properties` may contain the following additional lines:
 `run_as_user=MyUser`
 `secure\:run_as_password=MyPassword`
