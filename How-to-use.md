@@ -17,7 +17,7 @@ You also can configure settings using the [TeamCity configuration parameters](ht
 * _run_as_additional_args_ - additional command line arguments for [_runAs_ tool](https://github.com/JetBrains/runAs/blob/master/README.md)
 
 # Implicit mode
-Sometimes there is a case when all build steps on the TeamCity agent should be runned under the specific user account. To use this scenario you should:
+Sometimes there is a case when all build steps on a TeamCity agent should be runned under the specific user account. To use this scenario you should:
 
 * Disable UI extensions for _runAs_ plugin via TeamCity server parameters. For example using the `-Dteamcity.runas.ui.enabled=false` command line argument
 
