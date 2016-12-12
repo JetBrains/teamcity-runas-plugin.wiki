@@ -8,7 +8,7 @@ All you need to do is:
 That's it! Once the build is run, the plugin runs all commands under the specified Windows user account.
 
 # Implicit mode
-Sometimes there is a case when all build steps on a TeamCity agent should be runned under the specific user account. To use this scenario you should:
+Sometimes there is a case when all build steps on a TeamCity agent should be runned under the specific user account by default:
 
 * You could disable UI extensions for _runAs_ plugin, if it is needed, via TeamCity server parameters. For example using the `-Dteamcity.runas.ui.enabled=false` command line argument
 
