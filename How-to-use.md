@@ -7,7 +7,7 @@ All you need to do is:
 
 That's it! Once the build is run, the plugin runs all commands under the specified Windows user account.
 
-For agents under the Windows OS you could also specify Windows Integrity Level, logging level and [additional arguments](https://github.com/JetBrains/runAs/blob/master/README.md).
+For agents under the Windows OS you could also specify [Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625957.aspx), logging level and [additional arguments](https://github.com/JetBrains/runAs/blob/master/README.md).
 
 # Implicit mode
 Sometimes there is a case when all build steps on a TeamCity agent should be runned under the specific user account by default:
