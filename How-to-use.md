@@ -5,16 +5,19 @@ All you need to do is:
 
 ![For example](/JetBrains/teamcity-runas-plugin/blob/master/docs/RunAs.png)
 
-That's it! Once the build is run, the plugin runs all commands under the specified Windows user account.
+That's it! Once the build is run, the plugin runs all the commands under the specified Windows user account.
 
-For agents under Windowsit is possible to specify [the Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625957.aspx), the logging level, and [additional arguments](https://github.com/JetBrains/runAs/blob/master/README.md).
+For agents under Windows it is possible to specify [the Windows Integrity Level](https://msdn.microsoft.com/en-us/library/bb625957.aspx), the logging level, and [additional arguments](https://github.com/JetBrains/runAs/blob/master/README.md).
 
 # Implicit mode
-Sometimes there may be a case when all build steps on a TeamCity agent should be run under a specific user account by default. To do that
+There may be a case when all build steps on a TeamCity agent should be run under a specific user account by default. To do that
 
-* Disable the UI extensions for _runAs_ plugin, if needed, via TeamCity server parameters. For example, using the `-Dteamcity.runAs.ui.enabled=false` command-line argument
+* Disable the UI extensions for the _runAs_ plugin, if needed, via the TeamCity server parameters. For example, using the `-Dteamcity.runAs.ui.enabled=false` command-line argument
 
-* Configure _runAs_ tool settings using the [TeamCity configuration parameters](https://confluence.jetbrains.com/display/TCDL/Configuring+Build+Parameters) or in  the file `buildAgent\conf\buildAgent.properties` for each build agent: _teamcity.runAs.username_ - for user name, _teamcity.runAs.password_ - for password, and _teamcity.runAs.additionalCommandLine_ - for additional command-line arguments for [_runAs_ tool](https://github.com/JetBrains/runAs/blob/master/README.md). For example, the file `c:\buildAgent\conf\buildAgent.properties` may contain the following additional lines: 
+* Configure the _runAs_ tool settings using the [TeamCity configuration parameters](https://confluence.jetbrains.com/display/TCDL/Configuring+Build+Parameters) or in  the file `buildAgent\conf\buildAgent.properties` for each build agent: 
+- _teamcity.runAs.username_ - for user name, _teamcity.runAs.password_ - for password, and -
+ _teamcity.runAs.additionalCommandLine_ - for additional command line arguments for the [_runAs_ tool](https://github.com/JetBrains/runAs/blob/master/README.md). 
+For example, the file `c:\buildAgent\conf\buildAgent.properties` may contain the following additional lines: 
 
 `teamcity.runAs.username=MyUser`
 
