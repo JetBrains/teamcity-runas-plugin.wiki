@@ -4,7 +4,7 @@ To install the plugin, put the zip archive into the _plugins_ directory under th
 
 ## As Windows service under a __Local System__ account
 
-The Local System account has all required permission and _runAs_ plug is working from-the-box.
+The Local System account has all required permissions and the _runAs_ plugin is working from-the-box.
 
 ## As Windows service under a __specified__ windows account
 
@@ -22,13 +22,13 @@ runGrantAccess.cmd BuildUser
 
 ## As a console application
 
-If you are starting the agent as an Windows console application your Windows user account **must have administrative privileges**.
+If you are starting the TeamCity agent as an Windows console application your Windows user account **must have administrative privileges**.
 
 # TeamCity agent on Linux
 
 ## As __ROOT__
 
-The ROOT has all required permission and _runAs_ plug is working from-the-box.
+The ROOT account has all required permissions and the _runAs_ plugin is working from-the-box.
 
 ## As not __ROOT__
 
