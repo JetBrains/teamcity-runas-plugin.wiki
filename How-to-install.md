@@ -5,7 +5,7 @@ If you are starting the agent as a Windows service, the agent's account (for exa
  
 These privileges can be added using *"Control Panel\\Administrative Tools\\Local Security Policy\\Local Policies\\User Rights Assignment\\Replace a process level token"* via a security policy. See [details](https://technet.microsoft.com/ru-ru/library/dn135243(v=ws.10).aspx). 
 
-Or use this [script](https://github.com/JetBrains/teamcity-runas-plugin/tree/master/scripts/windows) to grant required permissions, for example:
+Or use this [scripts](https://github.com/JetBrains/teamcity-runas-plugin/tree/master/scripts/windows) to grant required permissions, for example:
 
 ```
 runGrantAccess.cmd BuildUser
