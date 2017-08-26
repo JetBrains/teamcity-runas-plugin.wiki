@@ -1,7 +1,14 @@
 To install the plugin, put the zip archive into the _plugins_ directory under the TeamCity Data Directory. Restart the server. See the TeamCity documentation for [details](https://confluence.jetbrains.com/display/TCDL/Installing+Additional+Plugins).
 
-# TeamCity agent as Windows service
-If you are starting the agent as a Windows service, the agent's account (for example _AgentUser_) **must have  administrative privileges, must have an ability to replace a process level token (SeAssignPrimaryTokenPrivilege) and act as a part of the operating system (SeTcbPrivilege)** or needs to work under the Local Service account.
+# TeamCity agent on Windows
+
+## As Windows service under a __Local System__ account
+
+The Local System account has all required permission and _runAs_ plug is working from-the-box.
+
+## As Windows service under a __specified__ windows account
+
+If you are starting the agent as a Windows service using the specified TeamCity agent's Windows account (for example _AgentUser_) it **must have administrative privileges, must have an ability to replace a process level token (SeAssignPrimaryTokenPrivilege) and act as a part of the operating system (SeTcbPrivilege)** or needs to work under the Local Service account.
  
 These privileges can be added using *"Control Panel\\Administrative Tools\\Local Security Policy\\Local Policies\\User Rights Assignment\\Replace a process level token"* via a security policy. See [details](https://technet.microsoft.com/ru-ru/library/dn135243(v=ws.10).aspx). 
 
@@ -13,8 +20,19 @@ runGrantAccess.cmd BuildUser
 
 **The changes don't take effect until the next login, so you'll have to restart the agent.**
 
+## As a console application
+
+If you are starting the agent as an Windows console application your Windows user account **must have administrative privileges**.
+
 # TeamCity agent on Linux
-If a TeamCity agent is not running under _root_, install [socat](http://www.dest-unreach.org/socat/). To install _socat_ under _Debian/Ubuntu_ Linux, use the following command:
+
+## As __ROOT__
+
+The ROOT has all required permission and _runAs_ plug is working from-the-box.
+
+## As not __ROOT__
+
+Install [socat](http://www.dest-unreach.org/socat/). To install _socat_ under _Debian/Ubuntu_ Linux, use the following command:
 
 `sudo apt-get update && sudo apt-get install socat`
 
