@@ -8,9 +8,9 @@ The Local System account has all required permissions and the _runAs_ plugin is 
 
 ## As Windows service under a __specified__ windows account
 
-If you are starting the agent as a Windows service using the specified TeamCity agent's Windows account (for example _AgentUser_) it **must have administrative privileges, must have an ability to replace a process level token (SeAssignPrimaryTokenPrivilege) and act as a part of the operating system (SeTcbPrivilege)** or needs to work under the Local Service account.
+If you are starting the agent as a Windows service using the specified TeamCity agent's Windows account (for example _AgentUser_), it **must have administrative privileges, must have the ability to replace a process level token (SeAssignPrimaryTokenPrivilege), and act as a part of the operating system (SeTcbPrivilege)** or needs to work under the Local Service account.
  
-These privileges can be added using *"Control Panel\\Administrative Tools\\Local Security Policy\\Local Policies\\User Rights Assignment\\Replace a process level token"* via a security policy. See [details](https://technet.microsoft.com/ru-ru/library/dn135243(v=ws.10).aspx). 
+These privileges can be added via a security policy using *"Control Panel\\Administrative Tools\\Local Security Policy\\Local Policies\\User Rights Assignment\\Replace a process level token"*. See [details](https://technet.microsoft.com/ru-ru/library/dn135243(v=ws.10).aspx). 
 
 Or use this [scripts](https://github.com/JetBrains/teamcity-runas-plugin/tree/master/scripts/windows) to grant required permissions, for example:
 
@@ -22,7 +22,7 @@ runGrantAccess.cmd BuildUser
 
 ## As a console application
 
-If you are starting the TeamCity agent as an Windows console application your Windows user account **must have administrative privileges**.
+If you are starting the TeamCity agent as an Windows console application, your Windows user account **must have administrative privileges**.
 
 # TeamCity agent on Linux
 
