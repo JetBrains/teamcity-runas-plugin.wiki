@@ -1,9 +1,8 @@
 Welcome to the [TeamCity runAs plugin](https://plugins.jetbrains.com/plugin/9007-runas-vnext) wiki!
 
-**This plugin is in an experimental state and may change significantly in the future. The plugin is provided without any  warranty and JetBrains accepts no responsibility for the compatibility, functionality, bugs, possible data loss, etc.**
+When building, testing, and deploying an application with TeamCity, you may need to run a build under a specific user account, different from the one used to run the build agent.
 
-# Purpose
-* Run TeamCity build steps under the specified Windows/Linux user account
+## TeamCity RunAs Plugin Overview
 
-# Issues out of scope
-* It is not responsible for the configuration accounts/groups
+The teamcity-runas plugin can be used to run TeamCity build steps under a specified user account on Windows or Linux.
+The plugin is compatible with TeamCity 10.0 and later.
