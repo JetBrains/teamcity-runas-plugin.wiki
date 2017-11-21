@@ -22,7 +22,7 @@ You can also do it using the provided [scripts](https://github.com/JetBrains/tea
 
 * With Debian/Ubuntu/Linux, the recommended setup is to run the TeamCity agent as _ROOT_, as in this case the account has all the required privileges and the _teamcity-runas_ plugin works out-of-the-box.
 
-* If you run the TeamCity agent as a user different from _ROOT_, you need to install _socat_ using the following command:
+* If you run the TeamCity agent as a user different from _ROOT_, you need to install _socat_ using the [following command](https://github.com/JetBrains/teamcity-runas-plugin/tree/master/scripts/linux):
   
   ```
   sudo apt-get update && sudo apt-get install socat
