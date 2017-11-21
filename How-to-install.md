@@ -11,7 +11,7 @@ The _teamcity-runas_ plugin requires the TeamCity agent’s account to have cert
 You can also do it using the provided [scripts](https://github.com/JetBrains/teamcity-runas-plugin/tree/master/scripts/windows), e.g.:
 
   ```
-  runGrantAccess.cmd BuildUser.
+  runGrantAccess.cmd BuildUser
   ```
 
   **The changes will not take effect until the next login, so you'll have to restart the agent.**
