@@ -25,7 +25,7 @@ The TeamCity agent must have the full control over the files created in the buil
 
 * For Windows, the account with administrative permissions used to run the TeamCity build agent will have sufficient rights to manage the files.
 
-* For Linux, if the TeamCity agent is not running under _ROOT_, it may encounter problems accessing artifacts in the build checkout directory. In this case the necessary permissions can be granted by running the following command:
+* For Linux, if the TeamCity agent is not running under _ROOT_, it may encounter problems accessing artifacts in the build checkout directory. In this case the necessary permissions can be granted by running the [following command](https://github.com/JetBrains/teamcity-runas-plugin/tree/master/scripts/linux):
 
   ```
   chmod -R a+rwX %teamcity.build.checkoutDir%
