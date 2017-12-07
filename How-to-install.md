@@ -7,7 +7,12 @@ The _teamcity-runas_ plugin requires the TeamCity agent’s account to have cert
 
 * If you are running the TeamCity agent as a Windows service under the _Local System_ account, it has all required permissions and the _teamcity-runas_ plugin works out-of-the-box.
 
-* If you are starting the agent as a Windows service using a specified Windows account (for example _AgentUser_), it **must have administrative privileges, must have the ability to replace a process level token (_SeAssignPrimaryTokenPrivilege_), and act as a part of the operating system (_SeTcbPrivilege_)** or needs to work under the _Local Service_ account. These privileges can be added via a security policy using **Control Panel | Administrative Tools | Local Security Policy | Local Policies | User Rights Assignment | Replace a process level token**. See Microsoft documentation for [details](https://technet.microsoft.com/ru-ru/library/dn135243(v=ws.10).aspx)
+* If you are starting the agent as a Windows service using a specified Windows account (for example _BuildUser_)
+  * it must have **administrative privileges**
+  * must have the ability to **replace a process level token** (_SeAssignPrimaryTokenPrivilege_)
+  * and **act as a part of the operating system** (_SeTcbPrivilege_) 
+
+These privileges can be added via a security policy using **Control Panel | Administrative Tools | Local Security Policy | Local Policies | User Rights Assignment | Replace a process level token**. See Microsoft documentation for [details](https://technet.microsoft.com/ru-ru/library/dn135243(v=ws.10).aspx)
 You can also do it using the provided [scripts](https://github.com/JetBrains/teamcity-runas-plugin/tree/master/scripts/windows), e.g.:
 
   ```
