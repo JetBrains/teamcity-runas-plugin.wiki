@@ -13,7 +13,7 @@ The _teamcity-runas_ plugin requires the TeamCity agent’s account to have cert
   * and **act as a part of the operating system** (_SeTcbPrivilege_) 
 
 These privileges can be added via a security policy using **Control Panel | Administrative Tools | Local Security Policy | Local Policies | User Rights Assignment | Replace a process level token**. See Microsoft documentation for [details](https://technet.microsoft.com/ru-ru/library/dn135243(v=ws.10).aspx)
-You can also do it using the provided [scripts](https://github.com/JetBrains/teamcity-runas-plugin/tree/master/scripts/windows), e.g.:
+You can also do it using the provided [scripts](https://github.com/JetBrains/teamcity-runas-plugin/tree/master/scripts/windows) under an administrative Windows user account, e.g.:
 
   ```
   runGrantAccess.cmd BuildUser
