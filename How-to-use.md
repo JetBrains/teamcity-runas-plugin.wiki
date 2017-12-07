@@ -1,4 +1,4 @@
-After the server restart, the plugin provides the Run As [build feature](https://confluence.jetbrains.com/display/TCDL/Adding+Build+Features) and you can add it to your build configuration specifying the username and password.
+The plugin provides the _Run As_ [build feature](https://confluence.jetbrains.com/display/TCDL/Adding+Build+Features) and you can add it to your build configuration specifying the username and password.
 
 ![For example](/JetBrains/teamcity-runas-plugin/blob/master/docs/RunAs.png)
 
@@ -8,16 +8,11 @@ If the credentials are invalid, the build fails with _“Authentication failure�
 
 Alternatively, to make sure the teamcity-runas plugin is configured properly, you can get the user whose account was used to run the build by checking the environment variables: _USERNAME_ (for Windows) / _USER_, _LOGNAME_ (for Linux).
 
-For example, you can add a command line build step with:
-
-* **_set USERNAME_** command on Windows 
-* **_echo "$USER" echo “$LOGNAME”_** on Linux
-
-This will print the user whose account was used to run the build into the log.
+For example, you can add _Command line_ build step with: ```whoami```. This will print the user whose account was used to run the build into the log.
 
 ## Accessing Files created by _‘Run As’_ User
 
-**It is important to note** that when running a build under a specified user account, all processes run in the environment specific for this user.
+:warning: **It is important to note** that when running a build under a specified user account, all processes run in the environment specific for this user.
 
 It means that all files created during the build (e.g. compiled classes, object files, executables, _dlls_, _Gradle/Maven_ cache files, TeamCity artifacts, some test statistics and so on) will have the _teamcity-runas_ user as the file owner.
 
@@ -31,4 +26,4 @@ The TeamCity agent must have the full control over the files created in the buil
   chmod -R a+rwX %teamcity.build.checkoutDir%
   ```
 
-as the last step of the build executed under the _‘Run As’_ user.
+  as the last step of the build executed under the _‘Run As’_ user.
