@@ -23,6 +23,16 @@ You can also do it using the provided [scripts](https://github.com/JetBrains/tea
 
 * If you are starting the TeamCity agent as a Windows console application, your Windows user account **must have administrative privileges**.
 
+### On Mac
+
+* With Mac, the recommended setup is to run the TeamCity agent as a user different from _ROOT_, you need to install _socat_ using the [following command](https://github.com/JetBrains/teamcity-runas-plugin/tree/master/scripts/mac):
+
+  ```
+  brew install socat
+  ```
+
+  :warning: **Make sure that any _runAs_ users have permissions to write and to execute files in the TeamCity agent's temporary directory: ```chmod a+rwx``` and to search in all its parent directories: ```chmod a+X```.**
+
 ### On Linux
 
 * With Debian/Ubuntu/Linux, the recommended setup is to run the TeamCity agent as _ROOT_, as in this case the account has all the required privileges and the _teamcity-runas_ plugin works out-of-the-box.
@@ -32,3 +42,5 @@ You can also do it using the provided [scripts](https://github.com/JetBrains/tea
   ```
   sudo apt-get update && sudo apt-get install socat
   ```
+
+  :warning: **Make sure that any _runAs_ users have permissions to write and to execute files in the TeamCity agent's temporary directory: ```chmod a+rwx``` and to search in all its parent directories: ```chmod a+X```.**
